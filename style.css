@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #ffffff, #f0f8ff);
+    color: #333;
+}
+header {
+    background: #d32f2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.tabs {
+    display: flex;
+    justify-content: center;
+    background: #388e3c;
+    padding: 10px;
+}
+.tab-button {
+    background: none;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+.tab-button.active {
+    background: #2e7d32;
+}
+.tab-button:hover {
+    background: #4caf50;
+}
+.tab-content {
+    display: none;
+    padding: 40px;
+    text-align: center;
+}
+.tab-content.active {
+    display: block;
+}
+#home {
+    background: url('https://via.placeholder.com/1200x400/ffffff/000000?text=Árvore+de+Natal') no-repeat center;
+    background-size: cover;
+    color: white;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#carta {
+    background: #fff3cd;
+    border: 2px solid #ffc107;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input, textarea, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    background: #d32f2f;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #b71c1c;
+}
+footer {
+    background: #388e3c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

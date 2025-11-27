@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Site Natalino - Celebre o Natal!</title>
+</head>
+<body>
+    <header>
+        <h1>🎄 Site Natalino 🎄</h1>
+        <p>Celebre o espírito do Natal com alegria e magia!</p>
+    </header>
+    
+    <div class="tabs">
+        <button class="tab-button active" onclick="showTab('home')">Home</button>
+        <button class="tab-button" onclick="showTab('quem-somos')">Quem Somos</button>
+        <button class="tab-button" onclick="showTab('carta')">Carta ao Papai Noel</button>
+        <button class="tab-button" onclick="showTab('contato')">Contato</button>
+    </div>
+    
+
+    </div>
+    
+    <div id="quem-somos" class="tab-content">
+        <h2>Quem Somos</h2>
+        <p>Este site é um portal dedicado ao Natal, criado para espalhar alegria e magia. Aqui, você pode aprender sobre tradições natalinas, ouvir músicas festivas e interagir com o Papai Noel enviando sua cartinha. Nosso objetivo é tornar o Natal especial para todos, especialmente as crianças!</p>
+        <p>Fundado em 2025, somos apaixonados por celebrar o espírito natalino com responsabilidade e diversão.</p>
+    </div>
+    
+    <div id="carta" class="tab-content">
+        <h2>Carta ao Papai Noel</h2>
+        <p>Escreva sua cartinha e envie para o Papai Noel! Conte o que você quer de presente e seus desejos para o ano novo.</p>
+        <form id="carta-form">
+            <input type="text" id="nome" placeholder="Seu nome" required>
+            <input type="email" id="email" placeholder="Seu e-mail (opcional)">
+            <textarea id="mensagem" rows="5" placeholder="Escreva sua cartinha aqui..." required></textarea>
+            <button type="submit">Enviar Carta</button>
+        </form>
+        <p id="resposta" style="display: none; color: green;">Sua carta foi enviada com sucesso! O Papai Noel vai ler em breve. 🎅</p>
+    </div>
+    
+    <div id="contato" class="tab-content">
+        <h1>Contato</h1>
+        <p>Número de telefone: (45) 9927-4538</p>
+        <p>Email: papai.noel@gmail.com</p>
+        <p>WhatsApp: (45) 99927-4538</p>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Site Natalino. Todos os direitos reservados. 🎄</p>
+    </footer>
+    
+    <script>
+        function showTab(tabId) {
+            // Ocultar todas as abas
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+            
+            // Remover classe active de todos os botões
+            const buttons = document.querySelectorAll('.tab-button');
+            buttons.forEach(button => button.classList.remove('active'));
+            
+            // Mostrar a aba selecionada
+            document.getElementById(tabId).classList.add('active');
+            
+            // Adicionar classe active ao botão clicado
+            event.target.classList.add('active');
+        }
+        
+        // Simulação de envio da carta ao Papai Noel
+        document.getElementById('carta-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('resposta').style.display = 'block';
+            // Aqui você pode adicionar código para enviar via email (ex: usando Fetch API com um backend)
+        });
+        
+        // Simulação de envio do contato
+        document.getElementById('contato-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('resposta-contato').style.display = 'block';
+            // Aqui você pode adicionar código para enviar via email
+        });
+    </script>
+</body>
+</html>
